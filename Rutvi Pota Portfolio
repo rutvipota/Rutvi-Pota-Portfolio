@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rutvi Pota | Portfolio</title>
+<style>
+body{font-family:Arial, Helvetica, sans-serif;margin:0;background:#f5f7fb;color:#1f2937}
+header{background:#111827;color:white;padding:40px 20px;text-align:center}
+header h1{margin:0;font-size:2.5rem}
+header p{margin:5px 0}
+.container{max-width:1000px;margin:auto;padding:30px}
+section{margin-bottom:40px}
+h2{border-bottom:2px solid #e5e7eb;padding-bottom:10px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.08)}
+.project{margin-bottom:20px}
+footer{text-align:center;padding:20px;background:#111827;color:white}
+a{color:#2563eb;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Rutvi Pota</h1>
+<p>Electrical & Computer Engineering Student</p>
+<p>(408) 364-6384 | rutvi.pota6@gmail.com</p>
+<p><a href="https://linkedin.com/in/rutvi-pota" target="_blank">LinkedIn</a></p>
+</header>
+
+<div class="container">
+
+<section>
+<h2>About</h2>
+<div class="card">
+<p>Electrical and Computer Engineering student with a strong foundation in embedded systems and digital design. Experienced in developing microcontroller firmware, CAD prototypes, and data analysis tools. Interested in building accessible technology that integrates hardware and software to solve real-world problems.</p>
+</div>
+</section>
+
+<section>
+<h2>Skills</h2>
+<div class="skills">
+<div class="card"><b>Programming</b><br>Java, Python, C/C++, MATLAB, Rust, Verilog/SystemVerilog</div>
+<div class="card"><b>Embedded & Electronics</b><br>Embedded Systems, Microcontrollers, Arduino, Low-Level Programming, Feedback Control Systems</div>
+<div class="card"><b>Design Tools</b><br>CAD Modeling, Excel/Sheets, Adobe Illustrator</div>
+<div class="card"><b>Sensors & Prototyping</b><br>Biosensors, Ultrasonic Sensors, Haptic Feedback, Rapid Prototyping</div>
+<div class="card"><b>Research</b><br>Data Analysis, Feasibility Studies, Technical Reviews, Design Iteration</div>
+<div class="card"><b>Leadership</b><br>Communication, Team Management</div>
+</div>
+</section>
+
+<section>
+<h2>Education</h2>
+<div class="card">
+<b>University of Washington</b> — B.S. Electrical & Computer Engineering (Expected 2027)<br>
+Seattle, WA
+<ul>
+<li>Coursework: Java Programming, Fundamentals of Electrical Engineering, Computer Hardware Skills</li>
+<li>Programming for Signal & Information Processing Applications</li>
+<li>Data Structures & Algorithms</li>
+</ul>
+</div>
+
+<div class="card" style="margin-top:15px">
+<b>Lynbrook High School</b> — San Jose, CA<br>
+GPA: 3.90 UW (Graduated Jun 2024)
+</div>
+</section>
+
+<section>
+<h2>Projects</h2>
+
+<div class="card project">
+<b>Walker Proximity Sensor</b> — Husky ADAPT (2025–Present)
+<ul>
+<li>Developing an ultrasonic proximity sensor with haptic feedback for accessibility support.</li>
+<li>Programming signal processing logic in Python.</li>
+<li>Integrating hardware and software for safe and non‑intrusive cueing.</li>
+</ul>
+</div>
+
+<div class="card project">
+<b>Lightweight Accessible Wheelchair</b> — Husky ADAPT (2024–2025)
+<ul>
+<li>Co-designed a collapsible wheelchair prototype for a child with cerebral palsy.</li>
+<li>Developed multiple CAD design iterations focused on ergonomics and safety.</li>
+</ul>
+</div>
+
+</section>
+
+<section>
+<h2>Experience</h2>
+
+<div class="card project">
+<b>ReJuvaFlow — Co-Founder & Research Lead</b>
+<ul>
+<li>Designed biodegradable blood storage device prototypes using CAD.</li>
+<li>Implemented feedback control systems for regulated flow.</li>
+<li>Authored technical documentation used in grant proposals.</li>
+</ul>
+</div>
+
+<div class="card project">
+<b>Hands-On STEM — Co-President</b>
+<ul>
+<li>Led nonprofit delivering free STEM workshops to 500+ underserved students.</li>
+<li>Managed a 9-member leadership team and organized 10+ workshops annually.</li>
+</ul>
+</div>
+
+<div class="card project">
+<b>UC Santa Cruz Science Internship Program</b>
+<ul>
+<li>Analyzed chronic pain research data using MATLAB, Python, and Excel.</li>
+<li>Identified correlations across 200+ patient datasets.</li>
+</ul>
+</div>
+
+<div class="card project">
+<b>Associated Scholars Directed Research Program</b>
+<ul>
+<li>Developed a low-cost biosensor pregnancy test prototype using Arduino.</li>
+</ul>
+</div>
+
+<div class="card project">
+<b>UC Santa Barbara Science Research Academies</b>
+<ul>
+<li>Built pneumatic actuators for soft robotics improving flexibility ~25%.</li>
+<li>Presented research at capstone seminar.</li>
+</ul>
+</div>
+
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 Rutvi Pota</p>
+</footer>
+
+</body>
+</html>
